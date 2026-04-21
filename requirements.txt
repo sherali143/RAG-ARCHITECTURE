@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+sentence-transformers
+openai
+fastapi
+uvicorn[standard]
